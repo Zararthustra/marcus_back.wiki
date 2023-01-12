@@ -3,8 +3,8 @@
 <table>
 
 <tr>
-<th>METHOD</th>
 <th>ENDPOINT</th>
+<th>METHOD</th>
 <th>HEADER</th>
 <th>QUERY PARAMETER</th>
 <th>BODY</th>
@@ -12,8 +12,8 @@
 </tr>
 
 <tr>
-<td>GET</td>
 <td>/masterpieces</td>
+<td>GET</td>
 <td>Authorization: Bearer <i>token<i/></td>
 <td></td>
 <td></td>
@@ -33,8 +33,8 @@
 </tr>
 
 <tr>
+<td></td>
 <td>POST</td>
-<td>/masterpieces</td>
 <td>Authorization: Bearer <i>token<i/></td>
 <td></td>
 <td>
