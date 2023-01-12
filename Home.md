@@ -14,7 +14,7 @@
 <tr>
 <td>/masterpieces</td>
 <td>GET</td>
-<td>Authorization: Bearer <i>token<i/></td>
+<td></td>
 <td>user_id<br><strong>optional</strong></td>
 <td></td>
 <td>
