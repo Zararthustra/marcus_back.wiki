@@ -53,7 +53,54 @@
 
 ```json
 {
-    "message": "Masterpiece added successfully."
+    "message": "Movie 101with position 2 successfully added to Masterpiece."
+}
+```
+
+</td>
+</tr>
+
+<tr>
+<td>/watchlists</td>
+<td>GET</td>
+<td></td>
+<td>user_id<br><strong>optional</strong></td>
+<td></td>
+<td>
+
+```json
+{
+    "total": 1,
+    "data": [
+        {
+            "movie_id": 254
+        }
+    ]
+}
+```
+
+</td>
+</tr>
+
+<tr>
+<td></td>
+<td>POST</td>
+<td>Authorization: Bearer <i>token<i/></td>
+<td></td>
+<td>
+
+```json
+{
+    "movie_id": 101
+}
+```
+
+</td>
+<td>
+
+```json
+{
+    "message": "Movie 105 successfully added to Watchlist."
 }
 ```
 
