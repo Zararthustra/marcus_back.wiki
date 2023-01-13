@@ -53,7 +53,7 @@
 
 ```json
 {
-    "message": "Movie 101with position 2 successfully added to Masterpiece."
+    "message": "Movie 101 with position 2 successfully added to Masterpiece."
 }
 ```
 
@@ -101,6 +101,55 @@
 ```json
 {
     "message": "Movie 105 successfully added to Watchlist."
+}
+```
+
+</td>
+</tr>
+
+<tr>
+<td>/votes</td>
+<td>GET</td>
+<td></td>
+<td>user_id<br><strong>optional</strong></td>
+<td></td>
+<td>
+
+```json
+{
+    "total": 1,
+    "data": [
+        {
+            "movie_id": 502,
+            "value": 4.5
+        }
+    ]
+}
+```
+
+</td>
+</tr>
+
+<tr>
+<td></td>
+<td>POST</td>
+<td>Authorization: Bearer <i>token<i/></td>
+<td></td>
+<td>
+
+```json
+{
+    "movie_id": 503,
+    "value": 3.0
+}
+```
+
+</td>
+<td>
+
+```json
+{
+    "message": "Movie 503 with Value 3.0 successfully added to Vote."
 }
 ```
 
