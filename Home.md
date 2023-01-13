@@ -156,4 +156,53 @@
 </td>
 </tr>
 
+<tr>
+<td>/critics</td>
+<td>GET</td>
+<td></td>
+<td>user_id<br><strong>optional</strong></td>
+<td></td>
+<td>
+
+```json
+{
+    "total": 1,
+    "data": [
+        {
+            "movie_id": 165,
+            "content": "J'adooooore ce film mais à la fin il meurt."
+        }
+    ]
+}
+```
+
+</td>
+</tr>
+
+<tr>
+<td></td>
+<td>POST</td>
+<td>Authorization: Bearer <i>token<i/></td>
+<td></td>
+<td>
+
+```json
+{
+    "movie_id": 189,
+    "content": "Pas ouf..."
+}
+```
+
+</td>
+<td>
+
+```json
+{
+    "message": "Movie 189 successfully added to Critic."
+}
+```
+
+</td>
+</tr>
+
 </table>
