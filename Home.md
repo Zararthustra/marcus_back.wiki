@@ -170,7 +170,10 @@
     "data": [
         {
             "movie_id": 165,
+            "movie_name": "Titanic",
             "content": "J'adooooore ce film mais à la fin il meurt."
+            "user_id": 2,
+            "user_name": "Robert"
         }
     ]
 }
@@ -189,6 +192,7 @@
 ```json
 {
     "movie_id": 189,
+    "movie_name": "Star Wars: La revanche des Siths",
     "content": "Pas ouf..."
 }
 ```
