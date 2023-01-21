@@ -120,9 +120,11 @@
     "total": 1,
     "data": [
         {
-            "movie_id": 502,
-            "value": 4.5
-        }
+            "movie_id": 508,
+            "movie_name": "Le cercle des poètes disparus",
+            "value": 4.5,
+            "user_id": 2,
+            "user_name": "Robert"
     ]
 }
 ```
@@ -140,6 +142,7 @@
 ```json
 {
     "movie_id": 503,
+    "movie_name": "Inspecteur Gadget",
     "value": 3.0
 }
 ```
@@ -149,7 +152,7 @@
 
 ```json
 {
-    "message": "Movie 503 with Value 3.0 successfully added to Vote."
+    "message": "Movie 503 Inspecteur Gadget successfully added to Vote."
 }
 ```
 
@@ -202,7 +205,7 @@
 
 ```json
 {
-    "message": "Movie 189 successfully added to Critic."
+    "message": "Movie 189 Star Wars: La revanche des Siths successfully added to Critic."
 }
 ```
 
