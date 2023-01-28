@@ -24,8 +24,10 @@
     "total": 1,
     "data": [
         {
-            "movie_id": 100,
-            "position": 1
+            "movie_id": 108,
+            "movie_name": "Matrix",
+            "user_id": 18,
+            "user_name": "roberto17"
         }
     ]
 }
@@ -44,7 +46,7 @@
 ```json
 {
     "movie_id": 101,
-    "position": 2
+    "movie_name": "Le monde de Némo"
 }
 ```
 
@@ -53,7 +55,7 @@
 
 ```json
 {
-    "message": "Movie 101 with position 2 successfully added to Masterpiece."
+    "message": "Movie 101 Le monde de Némo successfully added to Masterpiece."
 }
 ```
 
@@ -73,7 +75,8 @@
     "total": 1,
     "data": [
         {
-            "movie_id": 254
+            "movie_id": 254,
+            "movie_name": "Alice au pays des merveilles"
         }
     ]
 }
@@ -91,7 +94,8 @@
 
 ```json
 {
-    "movie_id": 101
+    "movie_id": 124,
+    "movie_name": "Star Trek"
 }
 ```
 
@@ -100,7 +104,7 @@
 
 ```json
 {
-    "message": "Movie 105 successfully added to Watchlist."
+    "message": "Movie 124 Star Trek successfully added to Watchlist."
 }
 ```
 
